@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOVINAM EAM'DROH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <h1>VOVINAM EAM'DROH</h1>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="#">TRANG CHỦ</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">CÂU LẠC BỘ</a>
+                    <div class="dropdown-content">
+                        <a href="diemdanh.html" id="navDiemDanhCLB">🎯 Điểm danh CLB</a>
+                        <a href="#" id="navThongTinCLB">ℹ️ Thông tin CLB</a>
+                    </div>
+                </li>
+                <li><a href="tintuc.html">TIN TỨC</a></li>
+                <li><a href="cuahang.html">CỬA HÀNG</a></li>
+            </ul>
+        </nav>
+        <div class="notification-bell" onclick="toggleThongBao()">
+            🔔 <span id="thongBaoBadge" class="badge">2</span>
+            <div id="thongBaoDropdown" class="thongbao-content">
+                <div class="thongbao-header">Thông báo của bạn</div>
+                <ul id="danhSachThongBao">
+                    <li style="text-align:center; padding: 10px;">Đang tải...</li>
+                </ul>
+            </div>
+        </div>
+        <div class="auth-buttons">
+            <button class="btn-login" onclick="window.location.href='dangnhap.html'">ĐĂNG NHẬP</button>
+            <button class="btn-register" onclick="window.location.href='dangky.html'">ĐĂNG KÝ</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <div class="hero-overlay"></div>
+            
+            <div class="hero-content">
+                <h2>RÈN LUYỆN THÂN THỂ - TU DƯỠNG TINH THẦN</h2>
+                <p>Khám phá tinh hoa võ thuật Việt Nam cùng Câu lạc bộ Vovinam Ea M'droh</p>
+                <button class="btn-primary" onclick="window.location.href='dangky.html'">THAM GIA NGAY</button>
+            </div>
+        </section>
+        <section class="clubs-section" style="padding: 50px 20px; text-align: center; background-color: #f8fafc;">
+        <h2 class="section-title" id="tieuDeCLB" style="color: #0056b3; margin-bottom: 30px;">CÁC CÂU LẠC BỘ TRỰC THUỘC</h2>
+        
+        <div class="clubs-grid" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+            
+            <div class="clb-card" data-name="CLB Lê Hữu Trác" style="background: white; padding: 20px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); width: 250px; transition: all 0.3s;">
+                <a href="clb-lehuutrac.html" style="text-decoration: none; color: inherit; display: block;">
+                    <img src="logo-le-huu-trac.png" alt="CLB Lê Hữu Trác" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
+                    <h3 style="color: #001f3f; font-size: 18px;">CLB Lê Hữu Trác</h3>
+                    <p style="color: #64748b; font-size: 14px; margin-top: 5px;">Trường THPT Lê Hữu Trác</p>
+                </a>
+            </div>
+
+            <div class="clb-card" data-name="CLB Nguyễn Huệ" style="background: white; padding: 20px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); width: 250px; transition: all 0.3s;">
+                <a href="clb-nguyenhue.html" style="text-decoration: none; color: inherit; display: block;">
+                    <img src="logo-nguyen-hue.png" alt="CLB Nguyễn Huệ" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
+                    <h3 style="color: #001f3f; font-size: 18px;">CLB Nguyễn Huệ</h3>
+                    <p style="color: #64748b; font-size: 14px; margin-top: 5px;">Trường THCS Nguyễn Huệ</p>
+                </a>
+            </div>
+
+            <div class="clb-card" data-name="CLB Hùng Vương" style="background: white; padding: 20px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); width: 250px; transition: all 0.3s;">
+                <a href="clb-hungvuong.html" style="text-decoration: none; color: inherit; display: block;">
+                    <img src="logo-hung-vuong.png" alt="CLB Hùng Vương" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
+                    <h3 style="color: #001f3f; font-size: 18px;">CLB Hùng Vương</h3>
+                    <p style="color: #64748b; font-size: 14px; margin-top: 5px;">Trường THCS Hùng Vương</p>
+                </a>
+            </div>
+
+            <div class="clb-card" data-name="CLB Y Ngông" style="background: white; padding: 20px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); width: 250px; transition: all 0.3s;">
+                <a href="clb-yngong.html" style="text-decoration: none; color: inherit; display: block;">
+                    <img src="logo-y-ngong.png" alt="CLB Y Ngông" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
+                    <h3 style="color: #001f3f; font-size: 18px;">CLB Y Ngông</h3>
+                    <p style="color: #64748b; font-size: 14px; margin-top: 5px;">Trường THCS Y Ngông Niê Kdăm</p>
+                </a>
+            </div>
+
+            <div class="clb-card" data-name="CLB Nội Trú" style="background: white; padding: 20px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); width: 250px; transition: all 0.3s;">
+                <a href="clb-noitru.html" style="text-decoration: none; color: inherit; display: block;">
+                    <img src="logo-noi-tru.png" alt="CLB Nội Trú" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
+                    <h3 style="color: #001f3f; font-size: 18px;">CLB Nội Trú</h3>
+                    <p style="color: #64748b; font-size: 14px; margin-top: 5px;">Trường PTDT Nội Trú</p>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+        <section style="background-color: #f8fafc; padding: 60px 20px;">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h2 style="text-align: center; color: #0056b3; font-size: 28px; font-weight: 800; margin-bottom: 40px;">TIN TỨC VÀ SỰ KIỆN</h2>
+            
+            <div id="tinTucTrangChuBox">
+                <p style="text-align: center; padding: 30px; font-weight: bold; color: #64748b;">⏳ Hệ thống đang tải các bản tin mới nhất...</p>
+            </div>
+            
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">VOVINAM EA M'DROH</h3>
+                <p class="slogan">"Tinh Hoa Võ Thuật Việt Nam"</p>
+                <p class="sub-slogan">Rèn luyện thân thể - Tu dưỡng tinh thần</p>
+            </div>
+            <div class="footer-col">
+                <h4>LIÊN HỆ</h4>
+                <p>📞 Hotline BCN: <strong>0922.904.904</strong></p>
+                <p>✉️ Email: <strong>chungpln10101@gmail.com</strong></p>
+                <p>📍 Địa chỉ: Cư M'gar, Đắk Lắk</p>
+            </div>
+            <div class="footer-col">
+                <h4>KẾT NỐI VỚI CHÚNG TÔI</h4>
+                <div class="social-links">
+                    <a href="https://zalo.me/0332803846" target="_blank" rel="noopener noreferrer" class="social-icon">Zalo IT</a> 
+                    <a href="https://zalo.me/0922904904" target="_blank" rel="noopener noreferrer" class="social-icon">Zalo HLV</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Vovinam Việt Võ Đạo - Ea M'droh. Thiết kế và phát triển bởi Phùng Lữ Ngọc Chung.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
